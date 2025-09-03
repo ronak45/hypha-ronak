@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
-import { listFilings } from "@/lib/filings";
+import { listFilings, listAllDocsFlat } from "@/lib/filings";
 
-export async function GET(): Promise<NextResponse<{ filings: Record<string, string[]> }>> {
+export async function GET(): Promise<NextResponse<{ filings: Record<string, string[]>; flat: { ticker: string; year: number; formType: string; title: string }[] }>> {
     const filings = await listFilings();
-    return NextResponse.json({ filings });
+    const flat = await listAllDocsFlat();
+    return NextResponse.json({ filings, flat });
 }

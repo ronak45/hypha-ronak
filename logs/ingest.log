@@ -1,0 +1,74 @@
+{"event": "ingest_started", "trace_id": "0fd645a9-5661-4343-92af-e5200624cf2d", "ts": "2025-09-03T19:10:57Z", "docs_root": "docs"}
+{"event": "ingest_files_discovered", "trace_id": "0fd645a9-5661-4343-92af-e5200624cf2d", "ts": "2025-09-03T19:10:57Z", "count": 27, "files": ["docs/AAPL/2021-10K.md", "docs/AAPL/2022-10K.md", "docs/AAPL/2023-10K.md", "docs/AAPL/2024-10K.md", "docs/AMZN/2021-10K.md", "docs/AMZN/2022-10K.md", "docs/AMZN/2023-10K.md", "docs/AMZN/2024-10K.md", "docs/COST/2021-10K.md", "docs/COST/2022-10K.md", "docs/COST/2023-10K.md", "docs/COST/2024-10K.md", "docs/F/2021-10K.md", "docs/F/2022-10K.md", "docs/F/2023-10K.md", "docs/F/2024-10K.md", "docs/GOOG/2022-10K.md", "docs/GOOG/2023-10K.md", "docs/GOOG/2024-10K.md", "docs/TSLA/2021-10K.md", "docs/TSLA/2022-10K.md", "docs/TSLA/2023-10K.md", "docs/TSLA/2024-10K.md", "docs/WMT/2021-10K.md", "docs/WMT/2022-10K.md", "docs/WMT/2023-10K.md", "docs/WMT/2024-10K.md"]}
+{"event": "file_ingest_started", "trace_id": "0fd645a9-5661-4343-92af-e5200624cf2d", "ts": "2025-09-03T19:10:57Z", "file": "docs/AAPL/2021-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "0fd645a9-5661-4343-92af-e5200624cf2d", "ts": "2025-09-03T19:11:07Z", "file": "docs/AAPL/2021-10K.md", "chunks_indexed": 508, "latency_ms": 10116}
+{"event": "file_ingest_started", "trace_id": "0fd645a9-5661-4343-92af-e5200624cf2d", "ts": "2025-09-03T19:11:07Z", "file": "docs/AAPL/2022-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "0fd645a9-5661-4343-92af-e5200624cf2d", "ts": "2025-09-03T19:11:17Z", "file": "docs/AAPL/2022-10K.md", "chunks_indexed": 503, "latency_ms": 9826}
+{"event": "file_ingest_started", "trace_id": "0fd645a9-5661-4343-92af-e5200624cf2d", "ts": "2025-09-03T19:11:17Z", "file": "docs/AAPL/2023-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "0fd645a9-5661-4343-92af-e5200624cf2d", "ts": "2025-09-03T19:11:27Z", "file": "docs/AAPL/2023-10K.md", "chunks_indexed": 493, "latency_ms": 10437}
+{"event": "file_ingest_started", "trace_id": "0fd645a9-5661-4343-92af-e5200624cf2d", "ts": "2025-09-03T19:11:27Z", "file": "docs/AAPL/2024-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "0fd645a9-5661-4343-92af-e5200624cf2d", "ts": "2025-09-03T19:11:39Z", "file": "docs/AAPL/2024-10K.md", "chunks_indexed": 624, "latency_ms": 11873}
+{"event": "file_ingest_started", "trace_id": "0fd645a9-5661-4343-92af-e5200624cf2d", "ts": "2025-09-03T19:11:39Z", "file": "docs/AMZN/2021-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "0fd645a9-5661-4343-92af-e5200624cf2d", "ts": "2025-09-03T19:11:51Z", "file": "docs/AMZN/2021-10K.md", "chunks_indexed": 471, "latency_ms": 11620}
+{"event": "file_ingest_started", "trace_id": "0fd645a9-5661-4343-92af-e5200624cf2d", "ts": "2025-09-03T19:11:51Z", "file": "docs/AMZN/2022-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "0fd645a9-5661-4343-92af-e5200624cf2d", "ts": "2025-09-03T19:12:06Z", "file": "docs/AMZN/2022-10K.md", "chunks_indexed": 790, "latency_ms": 15188}
+{"event": "file_ingest_started", "trace_id": "0fd645a9-5661-4343-92af-e5200624cf2d", "ts": "2025-09-03T19:12:06Z", "file": "docs/AMZN/2023-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "0fd645a9-5661-4343-92af-e5200624cf2d", "ts": "2025-09-03T19:12:14Z", "file": "docs/AMZN/2023-10K.md", "chunks_indexed": 480, "latency_ms": 8256}
+{"event": "file_ingest_started", "trace_id": "0fd645a9-5661-4343-92af-e5200624cf2d", "ts": "2025-09-03T19:12:14Z", "file": "docs/AMZN/2024-10K.md"}
+{"event": "ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:15:04Z", "docs_root": "docs"}
+{"event": "ingest_files_discovered", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:15:04Z", "count": 27, "files": ["docs/AAPL/2021-10K.md", "docs/AAPL/2022-10K.md", "docs/AAPL/2023-10K.md", "docs/AAPL/2024-10K.md", "docs/AMZN/2021-10K.md", "docs/AMZN/2022-10K.md", "docs/AMZN/2023-10K.md", "docs/AMZN/2024-10K.md", "docs/COST/2021-10K.md", "docs/COST/2022-10K.md", "docs/COST/2023-10K.md", "docs/COST/2024-10K.md", "docs/F/2021-10K.md", "docs/F/2022-10K.md", "docs/F/2023-10K.md", "docs/F/2024-10K.md", "docs/GOOG/2022-10K.md", "docs/GOOG/2023-10K.md", "docs/GOOG/2024-10K.md", "docs/TSLA/2021-10K.md", "docs/TSLA/2022-10K.md", "docs/TSLA/2023-10K.md", "docs/TSLA/2024-10K.md", "docs/WMT/2021-10K.md", "docs/WMT/2022-10K.md", "docs/WMT/2023-10K.md", "docs/WMT/2024-10K.md"]}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:15:04Z", "file": "docs/AAPL/2021-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:15:12Z", "file": "docs/AAPL/2021-10K.md", "chunks_indexed": 508, "latency_ms": 8460}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:15:12Z", "file": "docs/AAPL/2022-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:15:24Z", "file": "docs/AAPL/2022-10K.md", "chunks_indexed": 503, "latency_ms": 11104}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:15:24Z", "file": "docs/AAPL/2023-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:15:33Z", "file": "docs/AAPL/2023-10K.md", "chunks_indexed": 493, "latency_ms": 9404}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:15:33Z", "file": "docs/AAPL/2024-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:15:44Z", "file": "docs/AAPL/2024-10K.md", "chunks_indexed": 624, "latency_ms": 10646}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:15:44Z", "file": "docs/AMZN/2021-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:15:52Z", "file": "docs/AMZN/2021-10K.md", "chunks_indexed": 471, "latency_ms": 8794}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:15:52Z", "file": "docs/AMZN/2022-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:16:08Z", "file": "docs/AMZN/2022-10K.md", "chunks_indexed": 790, "latency_ms": 15284}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:16:08Z", "file": "docs/AMZN/2023-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:16:16Z", "file": "docs/AMZN/2023-10K.md", "chunks_indexed": 480, "latency_ms": 8513}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:16:16Z", "file": "docs/AMZN/2024-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:16:25Z", "file": "docs/AMZN/2024-10K.md", "chunks_indexed": 537, "latency_ms": 8984}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:16:25Z", "file": "docs/COST/2021-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:16:34Z", "file": "docs/COST/2021-10K.md", "chunks_indexed": 403, "latency_ms": 9051}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:16:34Z", "file": "docs/COST/2022-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:16:43Z", "file": "docs/COST/2022-10K.md", "chunks_indexed": 460, "latency_ms": 8947}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:16:43Z", "file": "docs/COST/2023-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:16:50Z", "file": "docs/COST/2023-10K.md", "chunks_indexed": 440, "latency_ms": 6886}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:16:50Z", "file": "docs/COST/2024-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:16:58Z", "file": "docs/COST/2024-10K.md", "chunks_indexed": 442, "latency_ms": 8422}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:16:58Z", "file": "docs/F/2021-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:17:18Z", "file": "docs/F/2021-10K.md", "chunks_indexed": 1124, "latency_ms": 19487}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:17:18Z", "file": "docs/F/2022-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:17:39Z", "file": "docs/F/2022-10K.md", "chunks_indexed": 1234, "latency_ms": 21344}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:17:39Z", "file": "docs/F/2023-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:18:00Z", "file": "docs/F/2023-10K.md", "chunks_indexed": 1139, "latency_ms": 21153}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:18:00Z", "file": "docs/F/2024-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:18:22Z", "file": "docs/F/2024-10K.md", "chunks_indexed": 1179, "latency_ms": 21055}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:18:22Z", "file": "docs/GOOG/2022-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:18:35Z", "file": "docs/GOOG/2022-10K.md", "chunks_indexed": 701, "latency_ms": 13802}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:18:35Z", "file": "docs/GOOG/2023-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:18:49Z", "file": "docs/GOOG/2023-10K.md", "chunks_indexed": 736, "latency_ms": 13985}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:18:49Z", "file": "docs/GOOG/2024-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:19:05Z", "file": "docs/GOOG/2024-10K.md", "chunks_indexed": 739, "latency_ms": 16141}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:19:05Z", "file": "docs/TSLA/2021-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:19:36Z", "file": "docs/TSLA/2021-10K.md", "chunks_indexed": 1521, "latency_ms": 30217}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:19:36Z", "file": "docs/TSLA/2022-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:19:48Z", "file": "docs/TSLA/2022-10K.md", "chunks_indexed": 727, "latency_ms": 12309}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:19:48Z", "file": "docs/TSLA/2023-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:20:06Z", "file": "docs/TSLA/2023-10K.md", "chunks_indexed": 998, "latency_ms": 18080}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:20:06Z", "file": "docs/TSLA/2024-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:20:23Z", "file": "docs/TSLA/2024-10K.md", "chunks_indexed": 779, "latency_ms": 17116}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:20:23Z", "file": "docs/WMT/2021-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:20:32Z", "file": "docs/WMT/2021-10K.md", "chunks_indexed": 501, "latency_ms": 9158}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:20:32Z", "file": "docs/WMT/2022-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:20:47Z", "file": "docs/WMT/2022-10K.md", "chunks_indexed": 707, "latency_ms": 14706}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:20:47Z", "file": "docs/WMT/2023-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:21:03Z", "file": "docs/WMT/2023-10K.md", "chunks_indexed": 800, "latency_ms": 16193}
+{"event": "file_ingest_started", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:21:03Z", "file": "docs/WMT/2024-10K.md"}
+{"event": "file_ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:21:18Z", "file": "docs/WMT/2024-10K.md", "chunks_indexed": 791, "latency_ms": 15141}
+{"event": "ingest_completed", "trace_id": "b7b73e94-cd4e-4cd6-8d8a-71d809e7d6d6", "ts": "2025-09-03T19:21:18Z", "files_indexed": 27, "chunks_indexed": 19827, "latency_ms": 374418}

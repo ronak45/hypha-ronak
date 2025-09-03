@@ -23,7 +23,27 @@ export async function listFilings(): Promise<Record<string, string[]>> {
     return filings.reduce((acc, curr) => ({ ...acc, ...curr }), {});
 }
 
-export async function getFiling(company: string, year: string): Promise<string> {
-    const file = path.join(DOCS_DIR, company, `${year}-10K.md`);
+export async function getFiling(company: string, year: string, formType: string = "10K"): Promise<string> {
+    const file = path.join(DOCS_DIR, company, `${year}-${formType}.md`);
     return await fs.readFile(file, "utf8");
+}
+
+export type FlatDoc = { ticker: string; year: number; formType: string; title: string };
+
+export async function listAllDocsFlat(): Promise<FlatDoc[]> {
+    const tickers = await listCompanies();
+    const out: FlatDoc[] = [];
+    for (const t of tickers) {
+        const files = await listFilingsForCompany(t);
+        for (const f of files) {
+            const m = f.match(/^(\d{4})-(10K|10-K)\.md$/i);
+            if (!m) continue;
+            const year = Number(m[1]);
+            const formType = m[2].toUpperCase();
+            out.push({ ticker: t.toUpperCase(), year, formType, title: `${t.toUpperCase()} ${year} ${formType}` });
+        }
+    }
+    // sort by ticker asc, year desc
+    out.sort((a,b) => a.ticker.localeCompare(b.ticker) || b.year - a.year);
+    return out;
 }
